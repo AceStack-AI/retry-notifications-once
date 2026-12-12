@@ -1,0 +1,9 @@
+{
+  "id": "retry-notifications-once",
+  "version": 1,
+  "family": "Notification and Queue Service",
+  "durationMinutes": 45,
+  "aiPolicy": "optional",
+  "editable": ["src/worker.mjs", "test"],
+  "publicTests": "test/public.test.mjs"
+}
